@@ -1,0 +1,20 @@
+{
+  "mode": "weapons",
+  "replace": false,
+  "tiers": {
+    "high": [
+      {
+        "pattern": "pointblank:(?!.*(ammo|bullet|magazine|scope|sight|grip|muzzle|suppressor|stock|skin|printer|workstation)).*",
+        "value": 400,
+        "weight": 30
+      }
+    ],
+    "mythic": [
+      {
+        "pattern": "pointblank:(?!.*(ammo|bullet|magazine|scope|sight|grip|muzzle|suppressor|stock|skin|printer|workstation)).*",
+        "value": 700,
+        "weight": 30
+      }
+    ]
+  }
+}

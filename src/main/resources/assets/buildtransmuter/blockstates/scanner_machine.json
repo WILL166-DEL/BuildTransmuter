@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "buildtransmuter:block/scanner_machine"
+    },
+    "lit=true": {
+      "model": "buildtransmuter:block/scanner_machine_on"
+    }
+  }
+}

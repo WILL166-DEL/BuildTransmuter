@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "buildtransmuter-test",
+  "version": "1.0.0",
+  "name": "BuildTransmuter tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-client-gametest": ["dev.buildtransmuter.test.TransmuteGameTest"]
+  },
+  "depends": {
+    "buildtransmuter": "*"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "mode": "ore",
+  "replace": false,
+  "tiers": {
+    "basic": [
+      {
+        "item": "minecraft:coal",
+        "value": 2,
+        "weight": 14,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:raw_copper",
+        "value": 2,
+        "weight": 12,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:flint",
+        "value": 1,
+        "weight": 6,
+        "max_count": 32
+      },
+      {
+        "item": "minecraft:clay_ball",
+        "value": 1,
+        "weight": 5,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:iron_nugget",
+        "value": 2,
+        "weight": 6,
+        "max_count": 64
+      }
+    ],
+    "mid": [
+      {
+        "item": "minecraft:raw_iron",
+        "value": 10,
+        "weight": 14,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:iron_ingot",
+        "value": 10,
+        "weight": 10,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:copper_ingot",
+        "value": 2,
+        "weight": 8,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:redstone",
+        "value": 3,
+        "weight": 10,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:lapis_lazuli",
+        "value": 4,
+        "weight": 8,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:quartz",
+        "value": 4,
+        "weight": 8,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:amethyst_shard",
+        "value": 2,
+        "weight": 5,
+        "max_count": 64
+      }
+    ],
+    "high": [
+      {
+        "item": "minecraft:diamond",
+        "value": 60,
+        "weight": 10,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:emerald",
+        "value": 30,
+        "weight": 10,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:raw_gold",
+        "value": 12,
+        "weight": 12,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "value": 12,
+        "weight": 10,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:lapis_lazuli",
+        "value": 4,
+        "weight": 4,
+        "max_count": 64
+      }
+    ],
+    "mythic": [
+      {
+        "item": "minecraft:ancient_debris",
+        "value": 125,
+        "weight": 14,
+        "max_count": 16
+      },
+      {
+        "item": "minecraft:netherite_scrap",
+        "value": 125,
+        "weight": 10,
+        "max_count": 16
+      },
+      {
+        "item": "minecraft:netherite_ingot",
+        "value": 520,
+        "weight": 8,
+        "max_count": 16
+      },
+      {
+        "item": "minecraft:diamond",
+        "value": 60,
+        "weight": 10,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:emerald",
+        "value": 30,
+        "weight": 6,
+        "max_count": 64
+      }
+    ]
+  }
+}

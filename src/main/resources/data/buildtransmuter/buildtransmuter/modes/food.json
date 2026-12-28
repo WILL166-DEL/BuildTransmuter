@@ -1,0 +1,148 @@
+{
+  "mode": "food",
+  "replace": false,
+  "tiers": {
+    "basic": [
+      {
+        "item": "minecraft:bread",
+        "value": 4,
+        "weight": 14,
+        "max_count": 16
+      },
+      {
+        "item": "minecraft:apple",
+        "value": 3,
+        "weight": 10,
+        "max_count": 16
+      },
+      {
+        "item": "minecraft:baked_potato",
+        "value": 3,
+        "weight": 10,
+        "max_count": 16
+      },
+      {
+        "item": "minecraft:cookie",
+        "value": 1,
+        "weight": 8,
+        "max_count": 32
+      },
+      {
+        "item": "minecraft:melon_slice",
+        "value": 1,
+        "weight": 6,
+        "max_count": 32
+      },
+      {
+        "item": "minecraft:mushroom_stew",
+        "value": 5,
+        "weight": 6
+      },
+      {
+        "item": "minecraft:beetroot_soup",
+        "value": 5,
+        "weight": 4
+      }
+    ],
+    "mid": [
+      {
+        "item": "minecraft:cooked_beef",
+        "value": 6,
+        "weight": 14,
+        "max_count": 32
+      },
+      {
+        "item": "minecraft:cooked_porkchop",
+        "value": 6,
+        "weight": 12,
+        "max_count": 32
+      },
+      {
+        "item": "minecraft:cooked_chicken",
+        "value": 5,
+        "weight": 10,
+        "max_count": 32
+      },
+      {
+        "item": "minecraft:cooked_mutton",
+        "value": 5,
+        "weight": 8,
+        "max_count": 32
+      },
+      {
+        "item": "minecraft:cooked_salmon",
+        "value": 5,
+        "weight": 8,
+        "max_count": 32
+      },
+      {
+        "item": "minecraft:pumpkin_pie",
+        "value": 6,
+        "weight": 8,
+        "max_count": 16
+      },
+      {
+        "item": "minecraft:rabbit_stew",
+        "value": 12,
+        "weight": 6
+      },
+      {
+        "item": "minecraft:honey_bottle",
+        "value": 6,
+        "weight": 4,
+        "max_count": 16
+      }
+    ],
+    "high": [
+      {
+        "item": "minecraft:golden_carrot",
+        "value": 13,
+        "weight": 14,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:golden_apple",
+        "value": 100,
+        "weight": 12,
+        "max_count": 16
+      },
+      {
+        "item": "minecraft:cooked_beef",
+        "value": 6,
+        "weight": 6,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:cake",
+        "value": 20,
+        "weight": 4
+      },
+      {
+        "item": "minecraft:glistering_melon_slice",
+        "value": 13,
+        "weight": 2,
+        "max_count": 16
+      }
+    ],
+    "mythic": [
+      {
+        "item": "minecraft:enchanted_golden_apple",
+        "value": 1500,
+        "weight": 8,
+        "max_count": 4
+      },
+      {
+        "item": "minecraft:golden_apple",
+        "value": 100,
+        "weight": 12,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:golden_carrot",
+        "value": 13,
+        "weight": 10,
+        "max_count": 64
+      }
+    ]
+  }
+}

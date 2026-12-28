@@ -1,0 +1,293 @@
+{
+  "mode": "weapons",
+  "replace": false,
+  "tiers": {
+    "basic": [
+      {
+        "item": "minecraft:wooden_sword",
+        "value": 3,
+        "weight": 10
+      },
+      {
+        "item": "minecraft:stone_sword",
+        "value": 3,
+        "weight": 14
+      },
+      {
+        "item": "minecraft:wooden_axe",
+        "value": 4,
+        "weight": 6
+      },
+      {
+        "item": "minecraft:stone_axe",
+        "value": 5,
+        "weight": 12
+      },
+      {
+        "item": "minecraft:bow",
+        "value": 12,
+        "weight": 8
+      },
+      {
+        "item": "minecraft:arrow",
+        "value": 2,
+        "weight": 12,
+        "max_count": 32
+      }
+    ],
+    "mid": [
+      {
+        "item": "minecraft:copper_sword",
+        "value": 5,
+        "weight": 8
+      },
+      {
+        "item": "minecraft:copper_axe",
+        "value": 7,
+        "weight": 6
+      },
+      {
+        "item": "minecraft:iron_sword",
+        "value": 22,
+        "weight": 14,
+        "enchantments": {
+          "minecraft:sharpness": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:iron_axe",
+        "value": 32,
+        "weight": 12,
+        "enchantments": {
+          "minecraft:sharpness": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:iron_spear",
+        "value": 12,
+        "weight": 8
+      },
+      {
+        "item": "minecraft:crossbow",
+        "value": 24,
+        "weight": 10,
+        "enchantments": {
+          "minecraft:quick_charge": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "item": "minecraft:bow",
+        "value": 16,
+        "weight": 10,
+        "enchantments": {
+          "minecraft:power": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:arrow",
+        "value": 2,
+        "weight": 8,
+        "max_count": 64
+      },
+      {
+        "item": "minecraft:spectral_arrow",
+        "value": 4,
+        "weight": 4,
+        "max_count": 32
+      }
+    ],
+    "high": [
+      {
+        "item": "minecraft:diamond_sword",
+        "value": 125,
+        "weight": 14,
+        "enchantments": {
+          "minecraft:sharpness": [
+            2,
+            4
+          ],
+          "minecraft:unbreaking": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "item": "minecraft:diamond_axe",
+        "value": 185,
+        "weight": 10,
+        "enchantments": {
+          "minecraft:sharpness": [
+            2,
+            4
+          ],
+          "minecraft:unbreaking": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "item": "minecraft:diamond_spear",
+        "value": 64,
+        "weight": 8,
+        "enchantments": {
+          "minecraft:sharpness": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "item": "minecraft:golden_sword",
+        "value": 26,
+        "weight": 3,
+        "enchantments": {
+          "minecraft:looting": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:crossbow",
+        "value": 50,
+        "weight": 8,
+        "enchantments": {
+          "minecraft:quick_charge": [
+            1,
+            3
+          ],
+          "minecraft:piercing": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "item": "minecraft:bow",
+        "value": 50,
+        "weight": 8,
+        "enchantments": {
+          "minecraft:power": [
+            2,
+            4
+          ],
+          "minecraft:punch": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "item": "minecraft:trident",
+        "value": 220,
+        "weight": 6,
+        "enchantments": {
+          "minecraft:loyalty": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:spectral_arrow",
+        "value": 4,
+        "weight": 4,
+        "max_count": 64
+      }
+    ],
+    "mythic": [
+      {
+        "item": "minecraft:netherite_sword",
+        "value": 900,
+        "weight": 14,
+        "enchantments": {
+          "minecraft:sharpness": 5,
+          "minecraft:looting": [
+            2,
+            3
+          ],
+          "minecraft:unbreaking": 3,
+          "minecraft:mending": 1
+        }
+      },
+      {
+        "item": "minecraft:netherite_axe",
+        "value": 950,
+        "weight": 10,
+        "enchantments": {
+          "minecraft:sharpness": 5,
+          "minecraft:unbreaking": 3,
+          "minecraft:mending": 1
+        }
+      },
+      {
+        "item": "minecraft:netherite_spear",
+        "value": 850,
+        "weight": 8,
+        "enchantments": {
+          "minecraft:sharpness": [
+            4,
+            5
+          ],
+          "minecraft:unbreaking": 3
+        }
+      },
+      {
+        "item": "minecraft:trident",
+        "value": 500,
+        "weight": 8,
+        "enchantments": {
+          "minecraft:impaling": [
+            3,
+            5
+          ],
+          "minecraft:loyalty": 3,
+          "minecraft:mending": 1
+        }
+      },
+      {
+        "item": "minecraft:mace",
+        "value": 1400,
+        "weight": 4,
+        "enchantments": {
+          "minecraft:density": [
+            3,
+            5
+          ],
+          "minecraft:wind_burst": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:bow",
+        "value": 300,
+        "weight": 8,
+        "enchantments": {
+          "minecraft:power": 5,
+          "minecraft:punch": [
+            1,
+            2
+          ],
+          "minecraft:flame": 1,
+          "minecraft:infinity": 1
+        }
+      }
+    ]
+  }
+}

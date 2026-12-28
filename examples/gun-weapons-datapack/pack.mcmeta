@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Adds Point Blank guns to BuildTransmuter's Weapons mode",
+    "min_format": [
+      101,
+      1
+    ],
+    "max_format": [
+      101,
+      1
+    ]
+  }
+}

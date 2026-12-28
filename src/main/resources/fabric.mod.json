@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "buildtransmuter",
+  "version": "${version}",
+  "name": "BuildTransmuter",
+  "description": "Scan what you build and turn it into weapons, food, armour, tools or ore.",
+  "authors": [
+    "Miriam Oladipo"
+  ],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/buildtransmuter/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.buildtransmuter.BuildTransmuter"
+    ],
+    "client": [
+      "dev.buildtransmuter.client.BuildTransmuterClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

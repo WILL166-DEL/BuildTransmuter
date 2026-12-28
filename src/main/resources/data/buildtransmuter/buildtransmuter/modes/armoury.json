@@ -1,0 +1,339 @@
+{
+  "mode": "armoury",
+  "replace": false,
+  "tiers": {
+    "basic": [
+      {
+        "item": "minecraft:leather_helmet",
+        "value": 10,
+        "weight": 10
+      },
+      {
+        "item": "minecraft:leather_chestplate",
+        "value": 16,
+        "weight": 10
+      },
+      {
+        "item": "minecraft:leather_leggings",
+        "value": 14,
+        "weight": 10
+      },
+      {
+        "item": "minecraft:leather_boots",
+        "value": 8,
+        "weight": 10
+      },
+      {
+        "item": "minecraft:shield",
+        "value": 16,
+        "weight": 6
+      }
+    ],
+    "mid": [
+      {
+        "item": "minecraft:copper_helmet",
+        "value": 11,
+        "weight": 5
+      },
+      {
+        "item": "minecraft:copper_chestplate",
+        "value": 17,
+        "weight": 5
+      },
+      {
+        "item": "minecraft:copper_leggings",
+        "value": 15,
+        "weight": 5
+      },
+      {
+        "item": "minecraft:copper_boots",
+        "value": 9,
+        "weight": 5
+      },
+      {
+        "item": "minecraft:iron_helmet",
+        "value": 55,
+        "weight": 12,
+        "enchantments": {
+          "minecraft:protection": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:iron_chestplate",
+        "value": 85,
+        "weight": 12,
+        "enchantments": {
+          "minecraft:protection": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:iron_leggings",
+        "value": 75,
+        "weight": 12,
+        "enchantments": {
+          "minecraft:protection": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:iron_boots",
+        "value": 45,
+        "weight": 12,
+        "enchantments": {
+          "minecraft:protection": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:chainmail_helmet",
+        "value": 50,
+        "weight": 4
+      },
+      {
+        "item": "minecraft:chainmail_chestplate",
+        "value": 80,
+        "weight": 4
+      },
+      {
+        "item": "minecraft:chainmail_leggings",
+        "value": 70,
+        "weight": 4
+      },
+      {
+        "item": "minecraft:chainmail_boots",
+        "value": 40,
+        "weight": 4
+      },
+      {
+        "item": "minecraft:shield",
+        "value": 16,
+        "weight": 10,
+        "enchantments": {
+          "minecraft:unbreaking": [
+            0,
+            2
+          ]
+        }
+      }
+    ],
+    "high": [
+      {
+        "item": "minecraft:diamond_helmet",
+        "value": 325,
+        "weight": 14,
+        "enchantments": {
+          "minecraft:protection": [
+            1,
+            3
+          ],
+          "minecraft:unbreaking": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:diamond_chestplate",
+        "value": 505,
+        "weight": 14,
+        "enchantments": {
+          "minecraft:protection": [
+            1,
+            3
+          ],
+          "minecraft:unbreaking": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:diamond_leggings",
+        "value": 445,
+        "weight": 14,
+        "enchantments": {
+          "minecraft:protection": [
+            1,
+            3
+          ],
+          "minecraft:unbreaking": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:diamond_boots",
+        "value": 265,
+        "weight": 14,
+        "enchantments": {
+          "minecraft:protection": [
+            1,
+            3
+          ],
+          "minecraft:unbreaking": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "item": "minecraft:golden_helmet",
+        "value": 70,
+        "weight": 3,
+        "enchantments": {
+          "minecraft:protection": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "item": "minecraft:golden_chestplate",
+        "value": 106,
+        "weight": 3,
+        "enchantments": {
+          "minecraft:protection": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "item": "minecraft:golden_leggings",
+        "value": 94,
+        "weight": 3,
+        "enchantments": {
+          "minecraft:protection": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "item": "minecraft:golden_boots",
+        "value": 58,
+        "weight": 3,
+        "enchantments": {
+          "minecraft:protection": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "item": "minecraft:shield",
+        "value": 60,
+        "weight": 6,
+        "enchantments": {
+          "minecraft:unbreaking": 3,
+          "minecraft:mending": 1
+        }
+      },
+      {
+        "item": "minecraft:coast_armor_trim_smithing_template",
+        "value": 430,
+        "weight": 2
+      },
+      {
+        "item": "minecraft:dune_armor_trim_smithing_template",
+        "value": 430,
+        "weight": 2
+      },
+      {
+        "item": "minecraft:wild_armor_trim_smithing_template",
+        "value": 430,
+        "weight": 2
+      },
+      {
+        "item": "minecraft:sentry_armor_trim_smithing_template",
+        "value": 430,
+        "weight": 2
+      }
+    ],
+    "mythic": [
+      {
+        "item": "minecraft:netherite_helmet",
+        "value": 1100,
+        "weight": 14,
+        "enchantments": {
+          "minecraft:protection": 4,
+          "minecraft:unbreaking": 3,
+          "minecraft:mending": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "item": "minecraft:netherite_chestplate",
+        "value": 1280,
+        "weight": 14,
+        "enchantments": {
+          "minecraft:protection": 4,
+          "minecraft:unbreaking": 3,
+          "minecraft:mending": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "item": "minecraft:netherite_leggings",
+        "value": 1220,
+        "weight": 14,
+        "enchantments": {
+          "minecraft:protection": 4,
+          "minecraft:unbreaking": 3,
+          "minecraft:mending": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "item": "minecraft:netherite_boots",
+        "value": 1040,
+        "weight": 14,
+        "enchantments": {
+          "minecraft:protection": 4,
+          "minecraft:unbreaking": 3,
+          "minecraft:mending": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "item": "minecraft:netherite_upgrade_smithing_template",
+        "value": 600,
+        "weight": 8,
+        "max_count": 2
+      },
+      {
+        "item": "minecraft:silence_armor_trim_smithing_template",
+        "value": 900,
+        "weight": 3
+      },
+      {
+        "item": "minecraft:turtle_helmet",
+        "value": 400,
+        "weight": 3,
+        "enchantments": {
+          "minecraft:protection": 4,
+          "minecraft:respiration": 3
+        }
+      }
+    ]
+  }
+}

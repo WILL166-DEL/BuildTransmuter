@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:glass",
+    "R": "minecraft:redstone",
+    "C": "minecraft:observer",
+    "D": "minecraft:diamond"
+  },
+  "pattern": [
+    "IGI",
+    "RCR",
+    "IDI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "buildtransmuter:scanner_machine"
+  }
+}

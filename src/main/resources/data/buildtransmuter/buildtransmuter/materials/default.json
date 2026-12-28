@@ -1,0 +1,175 @@
+{
+  "replace": false,
+  "entries": [
+    {
+      "tag": "minecraft:logs",
+      "value": 4,
+      "grade": 0
+    },
+    {
+      "block": "minecraft:copper_block",
+      "value": 18,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:raw_copper_block",
+      "value": 18,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:coal_block",
+      "value": 18,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:iron_block",
+      "value": 90,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:raw_iron_block",
+      "value": 90,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:redstone_block",
+      "value": 27,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:lapis_block",
+      "value": 36,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:quartz_block",
+      "value": 16,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:amethyst_block",
+      "value": 8,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:copper_ore",
+      "value": 2,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:deepslate_copper_ore",
+      "value": 2,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:coal_ore",
+      "value": 2,
+      "grade": 0
+    },
+    {
+      "block": "minecraft:deepslate_coal_ore",
+      "value": 2,
+      "grade": 0
+    },
+    {
+      "block": "minecraft:iron_ore",
+      "value": 10,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:deepslate_iron_ore",
+      "value": 10,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:redstone_ore",
+      "value": 3,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:deepslate_redstone_ore",
+      "value": 3,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:lapis_ore",
+      "value": 4,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:deepslate_lapis_ore",
+      "value": 4,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:nether_quartz_ore",
+      "value": 4,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:gold_ore",
+      "value": 12,
+      "grade": 2
+    },
+    {
+      "block": "minecraft:deepslate_gold_ore",
+      "value": 12,
+      "grade": 2
+    },
+    {
+      "block": "minecraft:nether_gold_ore",
+      "value": 1,
+      "grade": 1
+    },
+    {
+      "block": "minecraft:emerald_ore",
+      "value": 30,
+      "grade": 2
+    },
+    {
+      "block": "minecraft:deepslate_emerald_ore",
+      "value": 30,
+      "grade": 2
+    },
+    {
+      "block": "minecraft:diamond_ore",
+      "value": 60,
+      "grade": 2
+    },
+    {
+      "block": "minecraft:deepslate_diamond_ore",
+      "value": 60,
+      "grade": 2
+    },
+    {
+      "block": "minecraft:gold_block",
+      "value": 108,
+      "grade": 2
+    },
+    {
+      "block": "minecraft:raw_gold_block",
+      "value": 108,
+      "grade": 2
+    },
+    {
+      "block": "minecraft:emerald_block",
+      "value": 270,
+      "grade": 2
+    },
+    {
+      "block": "minecraft:diamond_block",
+      "value": 540,
+      "grade": 2
+    },
+    {
+      "block": "minecraft:ancient_debris",
+      "value": 110,
+      "grade": 3
+    },
+    {
+      "block": "minecraft:netherite_block",
+      "value": 4500,
+      "grade": 3
+    }
+  ]
+}
