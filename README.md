@@ -1,6 +1,7 @@
 # BuildTransmuter
 
 Build something, scan it, and the Scanner Machine turns it into matching items.
+After 30 minutes of play, everyone is moved to an arena for a deathmatch inside a closing border.
 
 | | |
 |---|---|
@@ -16,12 +17,12 @@ Nothing to install. GitHub does the work.
 1. Every push starts a build. To start one by hand: **Actions > Build and test mod > Run workflow**.
 2. Open the newest run on the **Actions** tab.
 3. When "Build the mod jar" has a green tick, download **BuildTransmuter-jar** under **Artifacts** (you must be signed in).
-4. Unzip it. The mod is `buildtransmuter-1.0.0.jar`.
+4. Unzip it. The mod is `buildtransmuter-1.1.0.jar`.
 
-A second job, "Play test", starts Minecraft, scans a build in all five modes and uploads screenshots.
+A second job, "Play test", starts Minecraft, scans a build in all five modes, plays a deathmatch and uploads screenshots.
 If only that job is red, the jar was still built, but something in the game did not work as expected.
 
-To publish a download page, push a tag such as `v1.0.0`. The jar is then attached to a release.
+To publish a download page, push a tag such as `v1.1.0`. The jar is then attached to a release.
 
 ### Or on your own computer
 
@@ -31,7 +32,7 @@ The jar appears in `build/libs`. `gradlew.bat runClient` starts the game with th
 ## Install
 
 1. Install Fabric for Minecraft 26.1.2 from https://fabricmc.net/use.
-2. Put `buildtransmuter-1.0.0.jar` and Fabric API into `.minecraft/mods`.
+2. Put `buildtransmuter-1.1.0.jar` and Fabric API into `.minecraft/mods`.
 3. On a server, both files are needed on the server and on every client.
 
 ## Controls
@@ -74,6 +75,27 @@ Then check these:
 - **Protection.** On a server, scan inside spawn protection as a non-operator. Nothing is removed.
 - **Full machine.** Leave items in all slots and scan. The build stays and you are told to empty the machine.
 
+## Deathmatch
+
+1. The timer counts 30 minutes of play. It only runs while someone is online, and it is saved with the world.
+2. Chat warns at 15, 10, 5, 2 and 1 minutes and at 30 seconds. A bar shows the last 5 minutes.
+3. Everyone is moved to the arena, healed and fed. For 10 seconds nobody can be hurt.
+4. The border closes in from 100 blocks wide to 8 over 5 minutes. Being outside it costs a heart every half second.
+5. A beaten player does not die. They keep their items and watch as a spectator.
+6. A minute after the border stops, everyone slowly loses health, so the match always ends.
+7. The last player standing wins. Ten seconds later everyone is back where they were, in their old game mode.
+
+The arena is its own dimension, so the border and the fighting never touch the main world. Fighters are in adventure mode,
+so they cannot dig or build. Someone alone plays until the border has closed. Leaving for more than 30 seconds counts as
+losing. If the world is closed during a match, everyone goes home and the match starts again after a minute of play.
+
+| Command | Who | Result |
+|---|---|---|
+| `/deathmatch` | Everyone | Time left, or players left |
+| `/deathmatch start` | Operators, or cheats on | Start now |
+| `/deathmatch stop` | Operators, or cheats on | End the match and send everyone home |
+| `/deathmatch timer <minutes>` | Operators, or cheats on | Set the time left. Also allows another match |
+
 ## How a result is worked out
 
 1. The build gets a fingerprint from every block's type and relative position, plus counts, size, symmetry,
@@ -113,6 +135,16 @@ Created on first start. Restart after changing it. On a server, the server's fil
 | `ownerOnly` | true | Only the player who placed a machine may use it |
 | `respectBreakProtection` | true | Ask claim mods about every block |
 | `scanParticles`, `scanSounds` | true | Effects |
+| `deathmatchEnabled` | true | Turn the deathmatch on or off |
+| `deathmatchMinutes` | 30 | Play time before the match |
+| `deathmatchRepeats` | false | Start the timer again after each match |
+| `deathmatchMinPlayers` | 1 | Wait for this many players |
+| `arenaSize`, `arenaFinalSize` | 100, 8 | Border width at the start and end |
+| `arenaShrinkSeconds` | 300 | How long the border takes to close |
+| `arenaGraceSeconds` | 10 | Safe time at the start |
+| `arenaBorderDamage` | 2.0 | Damage every half second outside the border (2 is one heart) |
+| `suddenDeathSeconds` | 60 | Time after closing before everyone loses health |
+| `losersDropItems` | false | Beaten players drop everything they carry |
 
 Permission mods can use `buildtransmuter:use` and `buildtransmuter:bypass_owner`.
 
@@ -198,6 +230,7 @@ src/
       dev/
         buildtransmuter/
           test/
+            DeathmatchGameTest.java
             TransmuteGameTest.java
     resources/
       fabric.mod.json
@@ -225,6 +258,14 @@ src/
           data/
             OutputEntry.java
             TransmuteData.java
+          deathmatch/
+            Announcer.java
+            Arena.java
+            ArenaLayout.java
+            Deathmatch.java
+            DeathmatchCommand.java
+            DeathmatchData.java
+            ReturnPoint.java
           item/
             RemoteActions.java
             ScanRemoteItem.java
