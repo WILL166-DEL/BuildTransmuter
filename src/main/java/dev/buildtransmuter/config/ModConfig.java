@@ -42,6 +42,19 @@ public class ModConfig {
 	public boolean scanParticles = true;
 	public boolean scanSounds = true;
 
+	// Deathmatch
+	public boolean deathmatchEnabled = true;
+	public int deathmatchMinutes = 30;
+	public boolean deathmatchRepeats = false;
+	public int deathmatchMinPlayers = 1;
+	public int arenaSize = 100;
+	public int arenaFinalSize = 8;
+	public int arenaShrinkSeconds = 300;
+	public int arenaGraceSeconds = 10;
+	public double arenaBorderDamage = 2.0;
+	public int suddenDeathSeconds = 60;
+	public boolean losersDropItems = false;
+
 	public static ModConfig load(Path file, Logger logger) {
 		ModConfig config = new ModConfig();
 
@@ -83,6 +96,15 @@ public class ModConfig {
 		this.minMaterialShare = Math.clamp(this.minMaterialShare, 0.0, 1.0);
 		this.complexityBonus = Math.clamp(this.complexityBonus, 0.0, 10.0);
 		this.rememberedBlueprints = Math.clamp(this.rememberedBlueprints, 0, 4096);
+
+		this.deathmatchMinutes = Math.clamp(this.deathmatchMinutes, 1, 1440);
+		this.deathmatchMinPlayers = Math.clamp(this.deathmatchMinPlayers, 1, 100);
+		this.arenaSize = Math.clamp(this.arenaSize, 30, 300);
+		this.arenaFinalSize = Math.clamp(this.arenaFinalSize, 1, this.arenaSize);
+		this.arenaShrinkSeconds = Math.clamp(this.arenaShrinkSeconds, 5, 3600);
+		this.arenaGraceSeconds = Math.clamp(this.arenaGraceSeconds, 0, 300);
+		this.arenaBorderDamage = Math.clamp(this.arenaBorderDamage, 0.0, 100.0);
+		this.suddenDeathSeconds = Math.clamp(this.suddenDeathSeconds, 0, 3600);
 
 		if (this.tierMultipliers == null || this.tierMultipliers.length != 4) {
 			this.tierMultipliers = new double[] {0.70, 0.80, 0.85, 0.90};

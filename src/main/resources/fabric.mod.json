@@ -3,7 +3,7 @@
   "id": "buildtransmuter",
   "version": "${version}",
   "name": "BuildTransmuter",
-  "description": "Scan what you build and turn it into weapons, food, armour, tools or ore.",
+  "description": "Scan what you build and turn it into weapons, food, armour, tools or ore. Then fight it out in a deathmatch.",
   "authors": [
     "Miriam Oladipo"
   ],
