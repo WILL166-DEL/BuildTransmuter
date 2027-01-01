@@ -21,7 +21,7 @@ public final class DeathmatchCommand {
 		dispatcher.register(Commands.literal("deathmatch")
 				.executes(context -> run(context.getSource(), DeathmatchCommand::status))
 				.then(admin("start").executes(context -> run(context.getSource(),
-						match -> match.start() ? text("started") : text("already_running"))))
+						match -> match.startSoon() ? text("started") : text("already_running"))))
 				.then(admin("stop").executes(context -> run(context.getSource(),
 						match -> match.stop() ? text("stopped") : text("not_running"))))
 				.then(admin("timer").then(Commands.argument("minutes", IntegerArgumentType.integer(1, 1440)).executes(context -> {

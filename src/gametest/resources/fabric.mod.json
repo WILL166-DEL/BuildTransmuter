@@ -5,7 +5,7 @@
   "name": "BuildTransmuter tests",
   "environment": "*",
   "entrypoints": {
-    "fabric-client-gametest": ["dev.buildtransmuter.test.TransmuteGameTest", "dev.buildtransmuter.test.DeathmatchGameTest", "dev.buildtransmuter.test.ReadmeGameTest"]
+    "fabric-client-gametest": ["dev.buildtransmuter.test.TransmuteGameTest", "dev.buildtransmuter.test.DeathmatchGameTest", "dev.buildtransmuter.test.ReadmeGameTest", "dev.buildtransmuter.test.ArenaGameTest"]
   },
   "depends": {
     "buildtransmuter": "*"

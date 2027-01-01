@@ -99,7 +99,7 @@ public class ModConfig {
 
 		this.deathmatchMinutes = Math.clamp(this.deathmatchMinutes, 1, 1440);
 		this.deathmatchMinPlayers = Math.clamp(this.deathmatchMinPlayers, 1, 100);
-		this.arenaSize = Math.clamp(this.arenaSize, 30, 300);
+		this.arenaSize = Math.clamp(this.arenaSize, 30, 100);
 		this.arenaFinalSize = Math.clamp(this.arenaFinalSize, 1, this.arenaSize);
 		this.arenaShrinkSeconds = Math.clamp(this.arenaShrinkSeconds, 5, 3600);
 		this.arenaGraceSeconds = Math.clamp(this.arenaGraceSeconds, 0, 300);

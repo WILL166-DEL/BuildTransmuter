@@ -95,19 +95,20 @@ public class DeathmatchGameTest implements FabricClientGameTest {
 		on(world, server -> {
 			double edge = match().arena().borderSize() / 2 - 8;
 			ServerPlayer player = player(server, me);
-			player.teleportTo(player.level(), edge, player.getY(), 0.5, java.util.Set.of(), -90.0F, 0.0F, true);
+			player.teleportTo(player.level(), edge, match().arena().center().y + 6, 0.5, java.util.Set.of(), -90.0F, 0.0F, true);
 			return true;
 		});
 		context.waitTicks(15);
 		context.takeScreenshot("deathmatch_border");
 		on(world, server -> {
 			ServerPlayer player = player(server, me);
-			player.teleportTo(player.level(), 0.5, player.getY(), 0.5, java.util.Set.of(), 0.0F, 0.0F, true);
+			double stage = match().arena().center().y;
+			player.teleportTo(player.level(), 0.5, stage, 0.5, java.util.Set.of(), 0.0F, 0.0F, true);
 			// One bot is left outside the border, the other stands in the middle.
 			ServerPlayer outside = player(server, first);
-			outside.teleportTo(outside.level(), 60.5, outside.getY(), 0.5, java.util.Set.of(), 0.0F, 0.0F, true);
+			outside.teleportTo(outside.level(), 42.5, stage - 1, 0.5, java.util.Set.of(), 0.0F, 0.0F, true);
 			ServerPlayer inside = player(server, second);
-			inside.teleportTo(inside.level(), 2.5, inside.getY(), 0.5, java.util.Set.of(), 0.0F, 0.0F, true);
+			inside.teleportTo(inside.level(), 2.5, stage, 0.5, java.util.Set.of(), 0.0F, 0.0F, true);
 			ready(outside);
 			ready(inside);
 			return true;
@@ -141,7 +142,7 @@ public class DeathmatchGameTest implements FabricClientGameTest {
 	private static void soloMatch(ClientGameTestContext context, TestSingleplayerContext world) {
 		BuildTransmuter.config().arenaShrinkSeconds = 5;
 		world.getServer().runCommand("deathmatch start");
-		waitFor(context, world, "the solo match to start", 100, server -> match().phase() == Phase.FIGHT);
+		waitFor(context, world, "the solo match to start", 500, server -> match().phase() == Phase.FIGHT);
 		waitFor(context, world, "the solo match to end", 400, server -> match().phase() == Phase.WAITING);
 		world.getServer().runCommand("deathmatch timer 30");
 		check(on(world, server -> !match().isDone() && match().secondsLeft() > 1790), "The timer command did not work");

@@ -84,7 +84,7 @@
   "deathmatch.buildtransmuter.winner": "%s wins the deathmatch!",
   "deathmatch.buildtransmuter.draw": "Nobody survived",
   "deathmatch.buildtransmuter.going_home": "Going back in %s seconds",
-  "command.buildtransmuter.deathmatch.started": "Deathmatch started",
+  "command.buildtransmuter.deathmatch.started": "Deathmatch starting in 10 seconds",
   "command.buildtransmuter.deathmatch.already_running": "A deathmatch is already running",
   "command.buildtransmuter.deathmatch.stopped": "Deathmatch stopped",
   "command.buildtransmuter.deathmatch.not_running": "No deathmatch is running",

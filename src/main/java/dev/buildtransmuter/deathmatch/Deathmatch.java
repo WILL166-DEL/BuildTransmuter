@@ -54,6 +54,7 @@ public final class Deathmatch {
 	private static final int BAR_SECONDS = 300;
 	private static final int BUILD_SECONDS = 30;
 	private static final int RESTART_SECONDS = 60;
+	private static final int COMMAND_SECONDS = 10;
 	private static final int VICTORY_SECONDS = 10;
 	private static final int OFFLINE_SECONDS = 30;
 	private static final Set<Integer> CHAT_WARNINGS = Set.of(900, 600, 300, 120, 60, 30);
@@ -73,6 +74,8 @@ public final class Deathmatch {
 	private Phase phase = Phase.WAITING;
 	private int phaseTicks;
 	private int startingFighters;
+	/** Started by command, which also works when the timer is off or there are too few players. */
+	private boolean forced;
 
 	private Deathmatch(MinecraftServer server, ServerLevel arenaLevel) {
 		this.server = server;
@@ -174,7 +177,7 @@ public final class Deathmatch {
 		// Also catches players who were offline when the match ended.
 		this.sendEveryoneHome();
 
-		if (!BuildTransmuter.config().deathmatchEnabled || this.data.isDone()) {
+		if (!this.forced && (!BuildTransmuter.config().deathmatchEnabled || this.data.isDone())) {
 			this.bar.removeAllPlayers();
 			return;
 		}
@@ -194,7 +197,7 @@ public final class Deathmatch {
 		}
 
 		if (left <= 0) {
-			if (this.server.getPlayerList().getPlayers().size() >= BuildTransmuter.config().deathmatchMinPlayers) {
+			if (this.forced || this.server.getPlayerList().getPlayers().size() >= BuildTransmuter.config().deathmatchMinPlayers) {
 				this.start();
 			} else {
 				this.showBar(Component.translatable("deathmatch.buildtransmuter.need_players", BuildTransmuter.config().deathmatchMinPlayers), 1.0F);
@@ -222,6 +225,20 @@ public final class Deathmatch {
 
 	// ---- Start ----------------------------------------------------------------------------------
 
+	/** Starts after a short countdown, which leaves time to build the arena. Returns false if a match is already running. */
+	public boolean startSoon() {
+		if (this.phase != Phase.WAITING) {
+			return false;
+		}
+
+		if (this.data.isDone() || this.secondsLeft() > COMMAND_SECONDS) {
+			this.setSecondsLeft(COMMAND_SECONDS);
+		}
+
+		this.forced = true;
+		return true;
+	}
+
 	/** Starts at once, whatever the timer says. Returns false if a match is already running. */
 	public boolean start() {
 		if (this.phase != Phase.WAITING) {
@@ -244,6 +261,7 @@ public final class Deathmatch {
 
 		List<ServerPlayer> players = new ArrayList<>(this.server.getPlayerList().getPlayers().stream().filter(ServerPlayer::isAlive).toList());
 		Collections.shuffle(players);
+		this.forced = false;
 		this.fighters.clear();
 		this.offlineTicks.clear();
 		this.setPhase(Phase.GRACE);
