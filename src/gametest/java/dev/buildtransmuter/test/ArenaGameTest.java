@@ -53,15 +53,15 @@ public class ArenaGameTest implements FabricClientGameTest {
 			world.getServer().runOnServer(server -> checkArena(arena));
 			int renderDistance = context.computeOnClient(client -> {
 				int before = client.options.renderDistance().get();
-				client.options.renderDistance().set(12);
+				client.options.renderDistance().set(6);
 				client.options.hideGui = true;
 				return before;
 			});
 
 			for (View view : VIEWS) {
 				world.getServer().runOnServer(server -> look(player(server), arena, view));
-				context.waitTicks(30);
-				world.getClientLevel().waitForChunksRender();
+				// Waiting for every chunk takes too long without a graphics card, so give it a fixed time.
+				context.waitTicks(80);
 				context.takeScreenshot(view.name());
 			}
 

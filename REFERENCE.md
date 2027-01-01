@@ -45,7 +45,7 @@ Created on first start. Restart after changing it. On a server, the server's fil
 | `deathmatchMinutes` | 30 | Play time before the match |
 | `deathmatchRepeats` | false | Start the timer again after each match |
 | `deathmatchMinPlayers` | 1 | Wait for this many players |
-| `arenaSize`, `arenaFinalSize` | 100, 8 | Border width at the start and end |
+| `arenaSize`, `arenaFinalSize` | 100, 8 | Border width at the start and end. 100 is the largest: the arena's wall stands there |
 | `arenaShrinkSeconds` | 300 | How long the border takes to close |
 | `arenaGraceSeconds` | 10 | Safe time at the start |
 | `arenaBorderDamage` | 2.0 | Damage every half second outside the border (2 is one heart) |
@@ -102,12 +102,12 @@ Nothing to install. GitHub does the work.
 1. Every push starts a build. To start one by hand: **Actions > Build and test mod > Run workflow**.
 2. Open the newest run on the **Actions** tab.
 3. When "Build the mod jar" has a green tick, download **BuildTransmuter-jar** under **Artifacts** (you must be signed in).
-4. Unzip it. The mod is `buildtransmuter-1.1.0.jar`.
+4. Unzip it. The mod is `buildtransmuter-1.2.0.jar`.
 
 A second job, "Play test", starts Minecraft, scans a build in all five modes, plays a deathmatch and uploads screenshots.
 If only that job is red, the jar was still built, but something in the game did not work as expected.
 
-To publish a download page, push a tag such as `v1.1.0`. The jar is then attached to a release.
+To publish a download page, push a tag such as `v1.2.0`. The jar is then attached to a release.
 
 ### Or on your own computer
 
@@ -156,6 +156,7 @@ src/
       dev/
         buildtransmuter/
           test/
+            ArenaGameTest.java
             DeathmatchGameTest.java
             ReadmeGameTest.java
             TransmuteGameTest.java
@@ -188,7 +189,8 @@ src/
           deathmatch/
             Announcer.java
             Arena.java
-            ArenaLayout.java
+            ArenaDesign.java
+            ArenaTile.java
             Deathmatch.java
             DeathmatchCommand.java
             DeathmatchData.java

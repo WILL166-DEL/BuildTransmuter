@@ -13,7 +13,7 @@ Settings and adding your own items are in [REFERENCE.md](REFERENCE.md).
 | Minecraft Java Edition | 26.1.2 | Yes |
 | [Fabric Loader](https://fabricmc.net/use) | 0.20.1 or newer | Yes |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.155.5+26.1.2, or a newer one for 26.1.2 | **Yes, the only other mod you need** |
-| BuildTransmuter | 1.1.0 | Yes |
+| BuildTransmuter | 1.2.0 | Yes |
 | Vic's Point Blank and GeckoLib | Their Fabric 26.1.2 versions | No, only if you want guns in Weapons mode |
 
 The mod does not work on Forge or NeoForge, or on other Minecraft versions such as 26.4.
@@ -26,7 +26,7 @@ A server needs them too.
 1. Install Fabric for Minecraft 26.1.2.
 2. Get the jar: open the **Actions** tab of this repository, click the newest run with a green tick, and download
    **BuildTransmuter-jar** (you must be signed in to GitHub). Unzip it.
-3. Put `buildtransmuter-1.1.0.jar` and the Fabric API jar into the `mods` folder. Remove any older BuildTransmuter jar.
+3. Put `buildtransmuter-1.2.0.jar` and the Fabric API jar into the `mods` folder. Remove any older BuildTransmuter jar.
 4. Start the Fabric 26.1.2 profile.
 
 ## Test the scanner
@@ -96,6 +96,26 @@ For a real fight you need at least two players.
 
 To make test matches shorter, close the game and set `arenaShrinkSeconds` to `30` in `config/buildtransmuter.json`.
 
+### The arena
+
+![Preview of the arena](docs/arena-preview.jpg)
+
+(Preview drawn from the arena's plan. The game adds its own textures and lighting.)
+
+A round colosseum under a dark sky, split into five sectors, one for each conversion mode. Each has its own colours and
+a giant sculpture that is also cover:
+
+| Sector | Sculpture |
+|---|---|
+| Weapons (red) | A sword driven into glowing rock |
+| Food (orange) | A golden apple on a plate |
+| Armoury (blue) | A knight's helmet. It is hollow, with a way in at the back |
+| Utility (green) | A burning torch in a copper cogwheel |
+| Ore (purple) | Crystals growing out of ore |
+
+Between them are five lookouts to jump up on, broken columns and a ring of lava under glass, which is safe to walk on.
+The border closes in on the raised stage in the middle, under the floating scanner core.
+
 Good to know:
 
 - The timer only runs while someone is online. It is saved with the world.
@@ -111,7 +131,7 @@ Good to know:
 | `/give @s buildtransmuter:scanner_machine` | Operators, or commands on | Gives you the machine |
 | `/give @s buildtransmuter:scan_remote` | Operators, or commands on | Gives you the remote |
 | `/deathmatch` | Everyone | Shows the time left, or players left |
-| `/deathmatch start` | Operators, or commands on | Starts a match now |
+| `/deathmatch start` | Operators, or commands on | Starts a match in 10 seconds |
 | `/deathmatch stop` | Operators, or commands on | Ends the match and sends everyone home |
 | `/deathmatch timer <minutes>` | Operators, or commands on | Sets the time left, and allows another match |
 
