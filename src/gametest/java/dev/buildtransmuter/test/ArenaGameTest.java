@@ -24,7 +24,7 @@ public class ArenaGameTest implements FabricClientGameTest {
 	}
 
 	private static final View[] VIEWS = {
-			new View("arena_overview", 44, 46, 56, 0, 8, 0),
+			new View("arena_overview", 25, 66, 78, 0, 2, 4),
 			new View("arena_from_the_stage", 0.5, 6, 9, 0.5, 13, -30),
 			new View("arena_weapons", -7, 7, -6, 0, 14, -31),
 			new View("arena_food", 9, 7, -2, 29, 8, -9.5),
